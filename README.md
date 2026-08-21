@@ -15,6 +15,6 @@ Um projeto simples da Frontend Mentor, que fiz pra exercitar minhas habilidades 
 <br>
 <br>
 
-# Acesse Aqui
+## 🚀 Acesse o Projeto
 
-<a href="https://leandromartinstech-code.github.io/QR-code-Frontend-Mentor/" target="_blank">QR-Code Project</a>
+[**🔗 QR-Code Project**](https://leandromartinstech-code.github.io/QR-code-Frontend-Mentor/)
