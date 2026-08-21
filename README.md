@@ -17,4 +17,4 @@ Um projeto simples da Frontend Mentor, que fiz pra exercitar minhas habilidades 
 
 # Acesse Aqui
 
-<a href="">QR-Code Project</a>
+<a href="https://leandromartinstech-code.github.io/QR-code-Frontend-Mentor/" target="_blank">QR-Code Project</a>
