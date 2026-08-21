@@ -1,0 +1,52 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Outfit", sans-serif;
+   
+}
+
+.wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background-color: #D6E1F0;
+}
+
+.container {
+    max-width: 320px;
+    border-radius: 20px;
+    background-color: #ffffff;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+    padding: 15px 15px 60px;
+    text-align: center;
+}
+
+.qr-code img {
+    width: 100%;
+    border-radius: 12px;
+    align-items: center;
+    display: block;
+}
+
+h2 {
+    font-size: 22px;
+    text-align: center;
+    font-weight: 700;
+    margin: 15px 10px;
+
+}
+
+p {
+    font-weight: lighter;
+    opacity: 0.8;
+}
+
+.attribution {
+    position: relative;
+    font-size: 0.6875rem;
+    text-align: center;
+    color: #3D51A2;
+    margin-top: -30px;
+}
